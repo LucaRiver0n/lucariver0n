@@ -17,7 +17,7 @@ Busco oportunidades para aplicar mis conocimientos, afrontar nuevos desafíos y 
 
 ### 🔍 Análisis de transacciones sospechosas
 
-Proyecto integral de análisis de datos financieros orientado a la identificación de operaciones sospechosas y patrones transaccionales mediante Excel, Power Query, PostgreSQL y Power BI, utilizando datos simulados.
+Proyecto integral de análisis de datos financieros orientado a la identificación de operaciones sospechosas y patrones transaccionales mediante Excel, Power Query, PostgreSQL y Power BI.
 
 🔗 **[Ver proyecto completo](https://github.com/LucaRiver0n/transacciones_sospechosas)**
 
