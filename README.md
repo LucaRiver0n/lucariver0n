@@ -5,7 +5,7 @@
 
 📍 Montevideo, Uruguay
 
-Soy estudiante de Licenciatura en Estadística, enfocado en el análisis de datos, la programación y Business Intelligence.
+Soy estudiante de Licenciatura en Estadística, enfocado en el análisis de datos y la automatización
 
 Me apasiona transformar datos en información útil para comprender problemas, identificar patrones y mejorar la toma de decisiones.
 
